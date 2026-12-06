@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahulat — One App for Everyday Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="brand">
+        <div class="brand-circles" aria-hidden="true"><span class="circle circle-green"></span><span class="circle circle-blue"></span></div>
+        <span class="brand-name">Sahulat</span>
+        <span class="brand-tagline">one app for everyday services</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#categories">Services</a>
+        <a href="#providers">Providers</a>
+        <a href="#profile">Profile</a>
+        <a href="#booking">Book Now</a>
+        <a href="#bookings" class="nav-pill">My Bookings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. LANDING: NEW HERO ================= -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="hero-badge">Pakistan's everyday super app • Urdu &amp; English</span>
+          <h1>Trusted help for your home, health and bills.</h1>
+          <p class="hero-sub">Book verified electricians, plumbers, doctors and tutors in Karachi, Lahore and Islamabad, with clear PKR pricing.</p>
+
+          <form class="search-bar" action="#providers" role="search">
+            <div class="search-input-group">
+              <label for="service-query" class="sr-only">What service do you need?</label>
+              <input type="text" id="service-query" placeholder="Search AC repair, plumber, tutor..." />
+            </div>
+            <div class="search-select-group">
+              <label for="city-area" class="sr-only">Select area</label>
+              <select id="city-area">
+                <option>DHA &amp; Clifton, Karachi</option>
+                <option>Gulshan-e-Iqbal, Karachi</option>
+                <option>Johar Town, Lahore</option>
+                <option>F-10 &amp; F-11, Islamabad</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Find Pros</button>
+          </form>
+
+          <ul class="hero-points">
+            <li>Verified providers</li><li>Same-day visits</li><li>Cash or Raast payment</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hv-card hv-main">
+            <div class="hv-row">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt="" class="" />
+              <div><h3>Tariq Mahmood</h3><p>Master Electrician</p></div>
+              <span class="badge-verified" style="margin-left:auto">✓ Verified</span>
+            </div>
+            <div class="hv-meta">
+              <div><span>Next slot</span><strong>Today, 2:00 PM</strong></div>
+              <div><span>Starting at</span><strong>PKR 800</strong></div>
+            </div>
+          </div>
+          <div class="hv-card hv-status"><div class="tick">✓</div><div><strong>Booking confirmed</strong><span>DHA Phase 6, Karachi</span></div></div>
+          <div class="hv-card hv-rating"><strong>4.9</strong><em>★★★★★</em><br><span>320+ jobs done</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats strip -->
+    <div class="stats-strip">
+      <div class="container">
+        <div class="stats-grid">
+          <div><strong>300+</strong><span>Verified pros</span></div>
+          <div><strong>4.8★</strong><span>Average rating</span></div>
+          <div><strong>3</strong><span>Major cities</span></div>
+          <div><strong>24/7</strong><span>Support</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Categories -->
+    <section id="categories" class="section">
+      <div class="container">
+        <div class="section-header"><div><h2>Explore everyday categories</h2><p>Select a category to browse verified professionals near you.</p></div></div>
+        <div class="category-grid">
+          <a href="#providers" class="category-card"><div class="cat-icon bg-green-soft">🏠</div><h3>Home Services</h3><p>AC repair, plumbing, electrical, cleaning &amp; carpentry.</p><span class="cat-link">120+ Pros &rarr;</span></a>
+          <a href="#providers" class="category-card"><div class="cat-icon bg-blue-soft">🩺</div><h3>Health</h3><p>Home nursing, physiotherapists, lab tests &amp; consultations.</p><span class="cat-link">85+ Specialists &rarr;</span></a>
+          <a href="#providers" class="category-card"><div class="cat-icon bg-green-soft">⚡</div><h3>Bills &amp; Top-ups</h3><p>Electricity, gas, internet bills &amp; instant mobile load.</p><span class="cat-link">Instant Pay &rarr;</span></a>
+          <a href="#providers" class="category-card"><div class="cat-icon bg-blue-soft">📚</div><h3>Education</h3><p>O/A Levels home tutors, Quran teachers &amp; spoken English.</p><span class="cat-link">95+ Tutors &rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header"><div><h2>How Sahulat works</h2><p>Three simple steps from search to service.</p></div></div>
+        <ol class="steps">
+          <li><h3>Find a provider</h3><p>Search by service and area, then compare ratings and prices.</p></li>
+          <li><h3>Book a slot</h3><p>Pick a date and time that suits you and add notes about the job.</p></li>
+          <li><h3>Track and pay</h3><p>Follow your booking status and pay in cash or by Raast after the service.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 2. PROVIDER LISTING ================= -->
+    <section id="providers" class="section providers">
+      <div class="container">
+        <div class="section-header">
+          <div><h2>Top rated service providers</h2><p>Verified professionals ready for same-day doorstep service.</p></div>
+          <div class="filter-bar" role="radiogroup" aria-label="Filter providers by category">
+            <input type="radio" name="f" id="f-all" checked><label class="filter-chip" for="f-all">All Services</label>
+            <input type="radio" name="f" id="f-home"><label class="filter-chip" for="f-home">Home Services</label>
+            <input type="radio" name="f" id="f-health"><label class="filter-chip" for="f-health">Health</label>
+            <input type="radio" name="f" id="f-edu"><label class="filter-chip" for="f-edu">Education</label>
+            <span class="filter-chip area-chip">📍 Karachi</span>
+          </div>
+        </div>
+        <div class="provider-grid">
+          <article class="provider-card" data-cat="home">
+            <div class="provider-top">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80" alt="Portrait of Tariq Mahmood" class="avatar" />
+              <div class="provider-meta">
+                <div class="name-row"><h3>Tariq Mahmood</h3><span class="badge-verified">✓ Verified</span></div>
+                <p class="service-role">Master Electrician &amp; UPS Specialist</p>
+                <p class="rating">★ 4.9 <span>(142 reviews)</span></p>
+              </div>
+            </div>
+            <div class="provider-details"><p><strong>Areas:</strong> DHA, Clifton, PECHS</p><p><strong>Starting:</strong> PKR 800 / visit</p></div>
+            <div class="card-actions"><a href="#profile" class="btn btn-outline">View Profile</a><a href="#booking" class="btn btn-primary">Book Now</a></div>
+          </article>
+          <article class="provider-card" data-cat="health">
+            <div class="provider-top">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" alt="Portrait of Dr. Ayesha Siddiqui" class="avatar" />
+              <div class="provider-meta">
+                <div class="name-row"><h3>Dr. Ayesha Siddiqui</h3><span class="badge-verified">✓ Verified</span></div>
+                <p class="service-role">Home Physiotherapist (DPT)</p>
+                <p class="rating">★ 5.0 <span>(98 reviews)</span></p>
+              </div>
+            </div>
+            <div class="provider-details"><p><strong>Areas:</strong> Gulshan, Bahadurabad, Karsaz</p><p><strong>Starting:</strong> PKR 2,500 / session</p></div>
+            <div class="card-actions"><a href="#profile" class="btn btn-outline">View Profile</a><a href="#booking" class="btn btn-primary">Book Now</a></div>
+          </article>
+          <article class="provider-card" data-cat="home">
+            <div class="provider-top">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Portrait of Kamran Yousuf" class="avatar" />
+              <div class="provider-meta">
+                <div class="name-row"><h3>Kamran Yousuf</h3><span class="badge-verified">✓ Verified</span></div>
+                <p class="service-role">Inverter AC &amp; Fridge Technician</p>
+                <p class="rating">★ 4.8 <span>(210 reviews)</span></p>
+              </div>
+            </div>
+            <div class="provider-details"><p><strong>Areas:</strong> North Nazimabad, FB Area</p><p><strong>Starting:</strong> PKR 1,200 / service</p></div>
+            <div class="card-actions"><a href="#profile" class="btn btn-outline">View Profile</a><a href="#booking" class="btn btn-primary">Book Now</a></div>
+          </article>
+          <article class="provider-card" data-cat="edu">
+            <div class="provider-top">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80" alt="Portrait of Zainab Raza" class="avatar" />
+              <div class="provider-meta">
+                <div class="name-row"><h3>Zainab Raza</h3><span class="badge-verified">✓ Verified</span></div>
+                <p class="service-role">O/A Levels Math &amp; Physics Tutor</p>
+                <p class="rating">★ 4.9 <span>(76 reviews)</span></p>
+              </div>
+            </div>
+            <div class="provider-details"><p><strong>Areas:</strong> Clifton, DHA Phase 5 &amp; 6</p><p><strong>Starting:</strong> PKR 1,800 / hour</p></div>
+            <div class="card-actions"><a href="#profile" class="btn btn-outline">View Profile</a><a href="#booking" class="btn btn-primary">Book Now</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. PROFILE + 4. BOOKING ================= -->
+    <section id="profile" class="section section-alt">
+      <div class="container split-layout">
+        <div class="profile-panel">
+          <span class="eyebrow">Provider profile</span>
+          <div class="profile-header">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=240&q=80" alt="Tariq Mahmood profile photo" class="profile-avatar-lg" />
+            <div>
+              <div class="name-row"><h2>Tariq Mahmood</h2><span class="badge-verified">✓ CNIC &amp; Skill Verified</span></div>
+              <p class="service-role">Senior Electrical &amp; Solar Technician</p>
+              <p class="rating">★ 4.9 rating • 320+ jobs completed</p>
+            </div>
+          </div>
+          <p class="profile-bio">8+ years of hands-on experience in residential wiring, DB box troubleshooting, inverter/UPS installation and LED lighting setup across Karachi.</p>
+          <div class="stats-row">
+            <div class="stat-box"><span class="stat-label">Experience</span><strong>8 Years</strong></div>
+            <div class="stat-box"><span class="stat-label">Price range</span><strong>PKR 800 – 3,500</strong></div>
+            <div class="stat-box"><span class="stat-label">Response</span><strong>Under 30 mins</strong></div>
+          </div>
+          <div class="areas-served">
+            <h4>Areas served</h4>
+            <div class="tag-list"><span>DHA Phase 1–8</span><span>Clifton</span><span>PECHS</span><span>Bahadurabad</span><span>Karsaz</span></div>
+          </div>
+          <a href="#booking" class="btn btn-secondary btn-full">Proceed to booking &darr;</a>
+        </div>
+
+        <div id="booking" class="booking-panel">
+          <span class="eyebrow">Instant reservation</span>
+          <h2>Book Tariq Mahmood</h2>
+          <p class="form-sub">Fill in your details below. Pay cash or Raast after the service is done.</p>
+          <form class="booking-form" action="#bookings">
+            <div class="form-group">
+              <label for="full-name">Full name *</label>
+              <input type="text" id="full-name" placeholder="e.g., Bilal Ahmed" required minlength="3" />
+              <small class="hint-text">Enter your name as it appears on your CNIC.</small>
+              <small class="error-text">Please enter your full name (at least 3 characters).</small>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Mobile number *</label>
+                <input type="tel" id="phone" placeholder="0300-1234567" pattern="[0-9]{4}-[0-9]{7}" required />
+                <small class="hint-text">Format: 03XX-XXXXXXX</small>
+                <small class="error-text">Use the format 0300-1234567.</small>
+              </div>
+              <div class="form-group">
+                <label for="booking-area">Area / locality *</label>
+                <select id="booking-area" required>
+                  <option value="">Choose area...</option>
+                  <option value="dha">DHA Phase 6, Karachi</option>
+                  <option value="clifton">Clifton Block 4, Karachi</option>
+                  <option value="pechs">PECHS Block 2, Karachi</option>
+                </select>
+                <small class="error-text">Please choose your area.</small>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-date">Preferred date *</label>
+                <input type="date" id="booking-date" min="2026-12-07" required />
+                <small class="error-text">Choose a date from tomorrow onwards.</small>
+              </div>
+              <div class="form-group">
+                <label for="time-slot">Time slot *</label>
+                <select id="time-slot" required>
+                  <option value="">Choose a slot...</option>
+                  <option value="morning">10:00 AM – 12:00 PM</option>
+                  <option value="afternoon">02:00 PM – 04:00 PM</option>
+                  <option value="evening">05:00 PM – 07:00 PM</option>
+                </select>
+                <small class="error-text">Please choose a time slot.</small>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notes">Problem notes (optional)</label>
+              <textarea id="notes" rows="3" maxlength="300" placeholder="Describe the issue (e.g., UPS tripping or breaker replacement needed)..."></textarea>
+            </div>
+            <div class="alert alert-info" role="note">Fill in all fields marked * to confirm your booking.</div>
+            <div class="alert alert-success" role="status"><strong>✓ Ready to book:</strong> Tariq Mahmood can visit the same day in your selected area.</div>
+            <button type="submit" class="btn btn-primary btn-full">Confirm Booking</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. MY BOOKINGS ================= -->
+    <section id="bookings" class="section">
+      <div class="container">
+        <div class="section-header"><div><h2>My bookings</h2><p>Track your active and past service requests.</p></div></div>
+        <div class="bookings-list">
+          <div class="booking-item">
+            <div class="booking-pro"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Tariq Mahmood" class="avatar-sm" /><div><h4>Tariq Mahmood — Electrician</h4><p>Today, 02:00 PM • DHA Phase 6, Karachi</p></div></div>
+            <div class="booking-meta"><span class="price-tag">PKR 1,200</span><span class="status-chip status-confirmed">Confirmed</span></div>
+          </div>
+          <div class="booking-item">
+            <div class="booking-pro"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80" alt="Dr. Ayesha Siddiqui" class="avatar-sm" /><div><h4>Dr. Ayesha Siddiqui — Physiotherapy</h4><p>Tomorrow, 11:00 AM • Bahadurabad, Karachi</p></div></div>
+            <div class="booking-meta"><span class="price-tag">PKR 2,500</span><span class="status-chip status-pending">Pending</span></div>
+          </div>
+          <div class="booking-item">
+            <div class="booking-pro"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Kamran Yousuf" class="avatar-sm" /><div><h4>Kamran Yousuf — AC Master Service</h4><p>02 Dec 2026 • North Nazimabad, Karachi</p></div></div>
+            <div class="booking-meta"><span class="price-tag">PKR 1,800</span><span class="status-chip status-completed">Completed</span></div>
+          </div>
+          <div class="booking-item">
+            <div class="booking-pro"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=120&q=80" alt="Zainab Raza" class="avatar-sm" /><div><h4>Zainab Raza — O-Levels Math Trial</h4><p>28 Nov 2026 • Clifton Block 4, Karachi</p></div></div>
+            <div class="booking-meta"><span class="price-tag">PKR 1,800</span><span class="status-chip status-cancelled">Cancelled</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta">
+          <div><h2>Need a hand at home today?</h2><p>Find a verified provider and book in under two minutes.</p></div>
+          <a href="#providers" class="btn">Find a provider</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="brand"><div class="brand-circles" aria-hidden="true"><span class="circle circle-green"></span><span class="circle circle-blue"></span></div><span class="brand-name">Sahulat</span></div>
+          <p>Built for Pakistani households. Book, pay and track everyday services in Urdu or English.</p>
+        </div>
+        <div><h4>Explore</h4><div class="footer-links"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#providers">Providers</a><a href="#bookings">My Bookings</a></div></div>
+        <div><h4>Services</h4><div class="footer-links"><a href="#providers">Home Services</a><a href="#providers">Health</a><a href="#providers">Bills &amp; Top-ups</a><a href="#providers">Education</a></div></div>
+      </div>
+      <p class="footer-bottom">&copy; 2026 Sahulat. Built for SAYLANI IT FemHack 2026 (demo data).</p>
+    </div>
+  </footer>
+
+</body>
+</html>
